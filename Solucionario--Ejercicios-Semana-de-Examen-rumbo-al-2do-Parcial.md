@@ -6,6 +6,6 @@
 |1081 Problem  D|[La décima plaga](https://jv.umsa.bo/problem.php?id=1081)| |
 |1348 Problem  E|[Esperanto](https://jv.umsa.bo/problem.php?id=1348)|[Link](https://github.com/starsaminf/solutions/blob/master/patito/p1348.java)|
 |1318 Problem  F|[Path](https://jv.umsa.bo/problem.php?id=1318)| |
-|1310 Problem  G|[Espacio de disco](https://jv.umsa.bo/problem.php?id=1310)|[Link](https://github.com/starsaminf/solutions/blob/master/patito/p1310.java)|
+|1310 Problem  G|[Espacio de disco](https://jv.umsa.bo/problem.php?id=1310)| |
 |1319 Problem  H|[Suma de Grupo de Numeros](https://jv.umsa.bo/problem.php?id=1319)| |
 |1006 Problem  I|[Cadena Bailarina](https://jv.umsa.bo/problem.php?id=1006)|[Link](https://github.com/starsaminf/solutions/blob/master/patito/p1006.java)|
